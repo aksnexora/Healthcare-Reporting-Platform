@@ -3,3 +3,4 @@ Disk Status: Healthy
 Memory Status: Normal
 Security Status: passed
 Maintenance Performed By: DevOps Team
+Health Check Script: server_health_check.sh
