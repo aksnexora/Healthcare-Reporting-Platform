@@ -1,0 +1,6 @@
+Application Name: Healthcare Reporting Platform
+Application Port: 8080
+Database Host: 192.168.10.30
+Database Port: 5432
+Log Directory: /var/log/healthcare
+Backup Directory: /var/backup/healthcare

@@ -1,0 +1,7 @@
+Server Name: HCR-PROD-01
+Operating System: Ubuntu 24.04 LTS
+Environment: Production
+IP address: 192.168.10.20
+Application Port: 8080
+Server Status: Running
+Owner: Healthcare Devops Team
